@@ -43,7 +43,7 @@ Step by step, with the 10-minute test checklist: **[Getting started](docs/GETTIN
 
 ## The advanced research viewer
 
-New in 0.4.0: linked MPR planes you can tilt, 3D volume rendering with a clip box, several series side by side, and saved measurements and segments, written for this product. A thirty-second recording of the real app on a made-up phantom is on the [website](https://zyvorai.github.io/zyvor-imaging-site/#live).
+Added in 0.4.0 and included in the current 0.5.0 Mac app: linked MPR planes you can tilt, 3D volume rendering with a clip box, several series side by side, and saved measurements and segments, written for this product. A thirty-second recording of the real app on a made-up phantom is on the [website](https://zyvorai.github.io/zyvor-imaging-site/#live).
 
 ![MPR in the research viewer, on a made-up phantom](media/viewer-mpr.jpg)
 
@@ -136,7 +136,7 @@ Sessions are hashed, mutations are origin-checked, the audit trail is recorded, 
 | [Intended use and limits](docs/INTENDED-USE.md) | What this is and is not |
 | [Security overview](docs/SECURITY-OVERVIEW.md) | The controls you can point at, and what is out of scope |
 | [Releases](docs/RELEASES.md) | What is in each evaluation release, and how to verify a download |
-| [What's new](docs/WHATS-NEW.md) | Changes from 0.2.0 to 0.4.4 |
+| [What's new](docs/WHATS-NEW.md) | Changes from 0.2.0 to 0.5.0 |
 | [Gallery](docs/GALLERY.md) | Every screen, light and dark |
 
 ## Feedback and contact
