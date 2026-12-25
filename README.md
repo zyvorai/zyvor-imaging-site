@@ -1,6 +1,6 @@
 <div align="center">
 
-![Zyvor Imaging: every study, in focus.](docs/assets/readme-hero.jpg)
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Imaging: every study, in focus.">
 
 # Zyvor Imaging
 
