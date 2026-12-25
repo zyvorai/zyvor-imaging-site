@@ -76,12 +76,36 @@ The full set (worklist, grid, orders, priors, image checks, export, cohort selec
 
 ## What you get
 
-| | |
-|---|---|
-| **Archive** | Original DICOM stored byte for byte, with UID hierarchy checks, duplicate handling and SHA-256 verification on read. |
-| **Studio** | A research viewer in the browser: scroll, window/level, measure, read tags. |
-| **Report** | Drafts, finalisation and immutable revisions. |
-| **Gateway** | Scanner connectivity over DIMSE (C-ECHO, C-STORE, Study Root C-FIND, C-MOVE) with a calling-AE allowlist, plus DICOMweb (STOW, QIDO, WADO, metadata, bulk data, frames, rendered PNG). |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Archive**<br>
+Original DICOM stored byte for byte, with UID hierarchy checks, duplicate handling and SHA-256 verification on read.
+
+</td>
+<td width="50%" valign="top">
+
+**Studio**<br>
+A research viewer in the browser: scroll, window/level, measure, read tags.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Report**<br>
+Drafts, finalisation and immutable revisions.
+
+</td>
+<td width="50%" valign="top">
+
+**Gateway**<br>
+Scanner connectivity over DIMSE (C-ECHO, C-STORE, Study Root C-FIND, C-MOVE) with a calling-AE allowlist, plus DICOMweb (STOW, QIDO, WADO, metadata, bulk data, frames, rendered PNG).
+
+</td>
+</tr>
+</table>
 
 **Built for imaging workflows**
 
