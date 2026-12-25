@@ -134,7 +134,6 @@ Sessions are hashed, mutations are origin-checked, the audit trail is recorded, 
 ## Feedback and contact
 
 - **Evaluations and demos:** [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20evaluation%20feedback&body=What%20I%20tried%3A%0A%0AWhat%20confused%20me%3A%0A%0AWhat%20I%20expected%20and%20did%20not%20find%3A%0A%0AMy%20role%20(doctor%20%2F%20technologist%20%2F%20IT)%3A)
-- **Pricing and licences:** INR 99,999 per site per year incl. 18% GST in India (up to 5 named users); US$1,009 per site per year excl. tax elsewhere. Buy: [zyvor.dev/buy](https://zyvor.dev/buy#zyvor-imaging). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo.
 - **Security:** [security@zyvor.dev](mailto:security@zyvor.dev)
 - **GitHub issues** are welcome for feedback on the evaluation. **Never include patient data, real images or credentials.** See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -142,8 +141,12 @@ Sessions are hashed, mutations are origin-checked, the audit trail is recorded, 
 
 <sub>Zyvor Imaging is built by [Zyvor AI Labs](https://zyvor.dev). The website files in this repository are generated from the product repository and are not edited by hand here. © 2026 Zyvor AI Labs. All rights reserved; no application source is published. Engineering release · Synthetic data only · Not for diagnostic use.</sub>
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Imaging Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
