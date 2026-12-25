@@ -10,7 +10,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/zyvorai/zyvor-imaging-site?label=latest&color=0a84ff&labelColor=1d1d1f)](https://github.com/zyvorai/zyvor-imaging-site/releases/latest) [![Website](https://img.shields.io/website?url=https%3A%2F%2Fzyvorai.github.io%2Fzyvor-imaging-site%2F&label=website&labelColor=1d1d1f&up_color=0a84ff)](https://zyvorai.github.io/zyvor-imaging-site/) [![Data](https://img.shields.io/badge/data-synthetic%20only-30d158?labelColor=1d1d1f)](docs/INTENDED-USE.md) [![Use](https://img.shields.io/badge/diagnostic%20use-not%20for-ff9f0a?labelColor=1d1d1f)](docs/INTENDED-USE.md) [![Status](https://img.shields.io/badge/status-engineering%20release-0a84ff?labelColor=1d1d1f)](docs/INTENDED-USE.md)
 
-[**Live demo**](https://demo.zyvor.dev:8443) · [**Try it in 2 minutes**](#try-it) · [**See it**](#see-it) · [**What you get**](#what-you-get) · [**Docs**](docs/README.md) · [**Releases**](https://github.com/zyvorai/zyvor-imaging-site/releases) · [**Ask for a demo**](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20demo%20access)
+[**Live demo**](https://demo.zyvor.dev) · [**Try it in 2 minutes**](#try-it) · [**See it**](#see-it) · [**What you get**](#what-you-get) · [**Docs**](docs/README.md) · [**Releases**](https://github.com/zyvorai/zyvor-imaging-site/releases) · [**Ask for a demo**](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20demo%20access)
 
 [Client overview (PDF)](docs/Zyvor-Imaging-Client-Overview.pdf)
 
@@ -29,13 +29,13 @@ This repository is the **public home of the Zyvor Imaging website and its evalua
 
 Pick the way that suits you. Every option uses **synthetic (made-up) patients**, never real ones.
 
-| | Path | Time | What you do |
-|---|---|---|---|
-| **1** | **Open a demo link** | about 2 min · nothing to install | [Email us](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20demo%20access). We send a web link, a username and a password. Open it in Chrome, Safari or Edge. |
-| **2** | **Mac app (30-day trial)** | about 5 min | Needs a Mac with Apple silicon and macOS 15 or later. Download **`Zyvor-Imaging-*.dmg`** from the [latest release](https://github.com/zyvorai/zyvor-imaging-site/releases/latest) (not "Source code"), drag it into **Applications**, open it, paste the web address from our email and sign in. For a free 30-day trial key, email [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20trial) and paste it under **Licence…**; the app keeps working without one. |
-| **3** | **Run the archive on this Mac** | about 15 min the first time | Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) once, then use the one-command start in option 4 below. There is no Windows version. |
-| **4** | **Live demo in one command** | about 2 min once Docker Desktop is running | On the [website's live demo section](https://zyvorai.github.io/zyvor-imaging-site/#live) the page writes one command and a fresh password for you, in your browser. Paste it into a terminal, open `http://127.0.0.1:8080` and sign in. Made-up studies only, including the phantom the viewer uses. |
-| **5** | **Hosted demo, no install** | about 1 min | Open [demo.zyvor.dev](https://demo.zyvor.dev) and press **Fill in the demo login** on the sign-in page (the login is also on the [website's live demo section](https://zyvorai.github.io/zyvor-imaging-site/#live)). A shared, read-only copy with made-up studies; it resets every night. |
+| Path | Time | What you do |
+|---|---|---|
+| **Hosted demo** | about 1 min | Open [demo.zyvor.dev](https://demo.zyvor.dev) and press **Fill in the demo login** (the login is also on the [website](https://zyvorai.github.io/zyvor-imaging-site/#live)). Shared, read-only, made-up studies, reset nightly. For a private login, [email us](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20demo%20access). |
+| **Mac app (30-day trial)** | about 5 min | Needs a Mac with Apple silicon and macOS 15 or later. Download **`Zyvor-Imaging-*.dmg`** from the [latest release](https://github.com/zyvorai/zyvor-imaging-site/releases/latest) (not "Source code"), drag it into **Applications**, open it, paste the web address from our email and sign in. For a free 30-day trial key, email [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20trial) and paste it under **Licence…**; the app keeps working without one. |
+| **On your own machine** | about 2 min once Docker Desktop is running | Install [Docker Desktop](https://www.docker.com/products/docker-desktop/). The [website's live demo section](https://zyvorai.github.io/zyvor-imaging-site/#live) writes one command and a fresh password in your browser. Paste it into a terminal, open `http://127.0.0.1:8080` and sign in. |
+
+The hosted demo was not responding when this page was last checked; the other two paths do not depend on it for the archive you run yourself.
 
 Step by step, with the 10-minute test checklist: **[Getting started](docs/GETTING-STARTED.md)** · Stuck? **[Troubleshooting](docs/TROUBLESHOOTING.md)**
 
@@ -103,15 +103,7 @@ More: **[What's new](docs/WHATS-NEW.md)**.
 
 ## Run it where your studies live
 
-| Option | For | Notes |
-|---|---|---|
-| **Live demo** | Anyone | Browser only. Open [demo.zyvor.dev:8443](https://demo.zyvor.dev:8443) and sign in as `viewer` (password on the [website](https://zyvorai.github.io/zyvor-imaging-site/#live)). Shared, read-only, synthetic data, resets nightly. |
-| **Private hosted demo** | Your team | Browser only, with your own login. Ask [sales](mailto:sales@zyvor.dev?subject=Zyvor%20Imaging%20demo%20access). |
-| **Mac app (DMG)** | Doctors on a Mac | Signed and notarized. Drag to Applications. |
-| **Registry image** | IT | `ghcr.io/zyvorai/zyvor-imaging`, public, `linux/amd64` and `linux/arm64`. |
-| **Your cluster** | IT | Compose, Helm, or one command on k3s/Kubernetes (NodePort token login, or an Envoy + Keycloak HTTPS edge). Both auto-seed synthetic studies. |
-
-Every release also ships a **CycloneDX software bill of materials**. See **[Releases](docs/RELEASES.md)** for what is in each one and how to verify a download.
+The registry image `ghcr.io/zyvorai/zyvor-imaging` is public (`linux/amd64` and `linux/arm64`) and runs with Compose, Helm or on k3s/Kubernetes: see [For IT teams](docs/GETTING-STARTED.md#for-it-teams). Releases ship a CycloneDX software bill of materials; see [Releases](docs/RELEASES.md) for what is in each and how to verify a download.
 
 ## Security posture
 
@@ -129,7 +121,7 @@ Sessions are hashed, mutations are origin-checked, the audit trail is recorded, 
 
 | | |
 |---|---|
-| [Getting started](docs/GETTING-STARTED.md) | The three ways to try it, and your 10-minute test checklist |
+| [Getting started](docs/GETTING-STARTED.md) | The ways to try it, and your 10-minute test checklist |
 | [Tutorials](docs/tutorials/README.md) | Install, the research viewer and segmenting, with recorded animations |
 | [Troubleshooting](docs/TROUBLESHOOTING.md) | The Mac says the app cannot be opened, Docker is not running, and similar |
 | [FAQ](docs/FAQ.md) | Straight answers: diagnosis, installs, AI features, your own images |
