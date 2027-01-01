@@ -163,7 +163,7 @@ Sessions are hashed, mutations are origin-checked, the audit trail is recorded, 
 
 ---
 
-<sub>Zyvor Imaging is built by [Zyvor AI Labs](https://zyvor.dev). The website files in this repository are generated from the product repository and are not edited by hand here. © 2026 Zyvor AI Labs. All rights reserved; no application source is published. Engineering release · Synthetic data only · Not for diagnostic use.</sub>
+<sub>Zyvor Imaging is built by [Zyvor AI Labs](https://zyvor.dev). The website files in this repository are generated from the product repository and are not edited by hand here. © 2027 Zyvor AI Labs. All rights reserved; no application source is published. Engineering release · Synthetic data only · Not for diagnostic use.</sub>
 
 ## Licence
 
